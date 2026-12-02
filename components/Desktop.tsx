@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import ContactPopup from './ContactPopup'
 
 type Icon = { id: string; symbol: string; label: string }
 
@@ -164,6 +165,7 @@ export default function Desktop({ terminalIconClicking, onTerminalOpen, onIconCl
         {/* Terminal window slot */}
         <div className="desktop-main">
           {children}
+          <ContactPopup />
         </div>
 
         {/* Right sidebar */}
