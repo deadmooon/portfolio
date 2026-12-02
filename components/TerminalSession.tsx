@@ -300,6 +300,7 @@ guest:x:1001:1001:Guest:/home/guest:/bin/ayberksh`}</pre>
             <Sep />
             <div className="pl-2 py-1 space-y-0.5">
               <div><Dim>email     </Dim><a href={`mailto:${p.email}`} className="hover:underline"><Green>{p.email}</Green></a></div>
+              <div><Dim>form      </Dim><a href="https://ayberkaydin.com.tr#contact" target="_blank" rel="noreferrer" className="hover:underline"><Green>ayberkaydin.com.tr</Green></a> <Dim>— drop me a message</Dim></div>
               <div><Dim>linkedin  </Dim><a href={`https://${p.linkedin}`} target="_blank" rel="noreferrer" className="hover:underline"><Green>{p.linkedin}</Green></a></div>
               <div><Dim>domain    </Dim>ayberkayd.in</div>
             </div>
@@ -557,6 +558,7 @@ guest:x:1001:1001:Guest:/home/guest:/bin/ayberksh`}</pre>
           <div className="pl-2 space-y-0.5">
             <Green>{tr ? 'İletişim' : 'Contact'}</Green>
             <div><Dim>email     </Dim><a href={`mailto:${p.email}`} className="hover:underline"><Green>{p.email}</Green></a></div>
+            <div><Dim>form      </Dim><a href="https://ayberkaydin.com.tr#contact" target="_blank" rel="noreferrer" className="hover:underline"><Green>ayberkaydin.com.tr</Green></a></div>
             <div><Dim>linkedin  </Dim><a href={`https://${p.linkedin}`} target="_blank" rel="noreferrer" className="hover:underline"><Green>{p.linkedin}</Green></a></div>
           </div>
         )
