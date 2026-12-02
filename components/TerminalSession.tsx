@@ -35,7 +35,7 @@ const ALL_COMMANDS = [
 
 const CAT_COMPLETIONS = [
   'about.txt','skills.txt','certs.txt','contact.txt',
-  'experience/README.md','experience/bilisim.txt','experience/estu-it.txt',
+  'experience/README.md','experience/hosting-comtr.txt','experience/zylicon.txt','experience/estu-it.txt','experience/bilisim.txt',
   'projects/careershipai/README.md','projects/bug-bounty/README.md',
   'downloads/README.txt',
 ]

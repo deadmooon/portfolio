@@ -5,21 +5,33 @@ export const profile = {
   university: 'Eskişehir Technical University',
   degree: 'Computer Engineering',
   period: '2021 – 2026',
-  email: 'ay.ayberkaydin@gmail.com',
+  email: 'ayberkaydin@ayberkaydin.com.tr',
   linkedin: 'linkedin.com/in/ayberk-aydin',
 }
 
 export const experience = [
   {
-    id: 'bilisim',
-    company: 'Bilishim Cyber Security and Artificial Intelligence Ltd',
-    role: 'Cyber Security Intern',
-    period: 'Jul 2025 – Aug 2025',
+    id: 'hosting-comtr',
+    company: 'Hosting.com.tr',
+    role: 'System Support Specialist',
+    period: 'Nov 2026 – Present',
     location: 'Remote',
     bullets: [
-      'Conducted vulnerability scans and security testing on web applications',
-      'Monitored network logs to detect anomalies and potential threats',
-      'Contributed to AI-focused cybersecurity project research and documentation',
+      'Resolve customer tickets across web hosting, domains, DNS, and email',
+      'Configure and troubleshoot cPanel/Plesk, WordPress, SSL, and DNS records (SPF/DKIM/DMARC)',
+      'Set up and migrate corporate email (ProMail / SmarterMail) for business clients',
+    ],
+  },
+  {
+    id: 'zylicon',
+    company: 'Zylicon',
+    role: 'Full Stack Developer',
+    period: 'Jul 2026 – Nov 2026',
+    location: 'Remote',
+    bullets: [
+      'Developed and maintained enterprise web applications using Next.js, TypeScript, and React',
+      'Designed relational data models with PostgreSQL (Supabase); built and maintained REST APIs',
+      'Contributed to full-stack features across frontend and backend in a production SaaS environment',
     ],
   },
   {
@@ -32,6 +44,18 @@ export const experience = [
       'Deployed a local VoIP system — configured servers, switches, and IP phones end-to-end',
       'Managed network infrastructure: routing, switching, VLAN assignments',
       'Monitored network traffic and flagged vulnerabilities using analysis tools',
+    ],
+  },
+  {
+    id: 'bilisim',
+    company: 'Bilishim Cyber Security and Artificial Intelligence Ltd',
+    role: 'Cyber Security Intern',
+    period: 'Jul 2025 – Aug 2025',
+    location: 'Remote',
+    bullets: [
+      'Conducted vulnerability scans and security testing on web applications',
+      'Monitored network logs to detect anomalies and potential threats',
+      'Contributed to AI-focused cybersecurity project research and documentation',
     ],
   },
 ]
@@ -101,15 +125,27 @@ export const profileTr = {
 
 export const experienceTr = [
   {
-    id: 'bilisim',
-    company: 'Bilişim Siber Güvenlik ve Yapay Zeka Ltd',
-    role: 'Siber Güvenlik Stajyeri',
-    period: 'Tem 2025 – Ağu 2025',
+    id: 'hosting-comtr',
+    company: 'Hosting.com.tr',
+    role: 'Sistem Destek Uzmanı',
+    period: 'Kas 2026 – Günümüz',
     location: 'Uzaktan',
     bullets: [
-      'Web uygulamalarında güvenlik açığı taraması ve güvenlik testleri gerçekleştirdim',
-      'Anormallikleri ve potansiyel tehditleri tespit etmek için ağ kayıtlarını izledim',
-      'Yapay zeka odaklı siber güvenlik projesi araştırma ve dokümantasyonuna katkı sağladım',
+      'Web hosting, alan adı, DNS ve e-posta konularında müşteri taleplerini çözüyorum',
+      'cPanel/Plesk, WordPress, SSL ve DNS kayıtlarını (SPF/DKIM/DMARC) yapılandırıyor ve sorun gideriyorum',
+      'İşletmeler için kurumsal e-posta (ProMail / SmarterMail) kurulumu ve taşıma işlemlerini gerçekleştiriyorum',
+    ],
+  },
+  {
+    id: 'zylicon',
+    company: 'Zylicon',
+    role: 'Full Stack Developer',
+    period: 'Tem 2026 – Kas 2026',
+    location: 'Uzaktan',
+    bullets: [
+      'Next.js, TypeScript ve React ile kurumsal web uygulamaları geliştirdim ve sürdürdüm',
+      'PostgreSQL (Supabase) ile ilişkisel veri modelleri tasarladım; REST API geliştirip sürdürdüm',
+      'Üretim ortamındaki bir SaaS üzerinde frontend ve backend genelinde full-stack özelliklere katkı sağladım',
     ],
   },
   {
@@ -122,6 +158,18 @@ export const experienceTr = [
       'Yerel VoIP sistemi kurdum — sunucuları, switchleri ve IP telefonları uçtan uca yapılandırdım',
       'Ağ altyapısını yönettim: routing, switching, VLAN atamaları',
       'Analiz araçlarıyla ağ trafiğini izledim ve güvenlik açıklarını raporladım',
+    ],
+  },
+  {
+    id: 'bilisim',
+    company: 'Bilişim Siber Güvenlik ve Yapay Zeka Ltd',
+    role: 'Siber Güvenlik Stajyeri',
+    period: 'Tem 2025 – Ağu 2025',
+    location: 'Uzaktan',
+    bullets: [
+      'Web uygulamalarında güvenlik açığı taraması ve güvenlik testleri gerçekleştirdim',
+      'Anormallikleri ve potansiyel tehditleri tespit etmek için ağ kayıtlarını izledim',
+      'Yapay zeka odaklı siber güvenlik projesi araştırma ve dokümantasyonuna katkı sağladım',
     ],
   },
 ]
