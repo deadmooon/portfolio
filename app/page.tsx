@@ -8,6 +8,7 @@ const LoginScreen    = dynamic(() => import('@/components/LoginScreen'),    { ss
 const Desktop        = dynamic(() => import('@/components/Desktop'),        { ssr: false })
 const TerminalWindow = dynamic(() => import('@/components/TerminalWindow'), { ssr: false })
 const MobileView     = dynamic(() => import('@/components/MobileView'),     { ssr: false })
+const MobilePopup    = dynamic(() => import('@/components/MobilePopup'),    { ssr: false })
 
 function genSessionId() {
   const seg = () => Math.random().toString(16).slice(2, 6).toUpperCase()
@@ -76,6 +77,7 @@ export default function Home() {
       {/* Mobile */}
       <div className="block md:hidden">
         <MobileView />
+        <MobilePopup />
       </div>
 
       {/* Desktop */}

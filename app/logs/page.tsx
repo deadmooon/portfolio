@@ -177,14 +177,40 @@ export default async function LogsPage({
             <tbody>
               {logs.map((l) => {
                 const isProbe = SUSPICIOUS.test(l.path)
+                const isIg = /Instagram/i.test(l.ua || '') || /[?&](ig|ref=instagram)\b/i.test(l.path || '')
                 const cmd = l.path.startsWith('/cmd?c=') ? safeDecode(l.path.slice(7)) : null
                 return (
-                  <tr key={l.id} className="border-t" style={{ borderColor: 'var(--border)' }}>
+                  <tr
+                    key={l.id}
+                    className="border-t"
+                    style={{
+                      borderColor: 'var(--border)',
+                      ...(isIg && {
+                        background:
+                          'linear-gradient(90deg, rgba(131,58,180,0.22), rgba(221,42,123,0.18) 45%, rgba(252,176,69,0.10))',
+                        boxShadow: 'inset 3px 0 0 #dd2a7b',
+                      }),
+                    }}
+                  >
                     <td className="px-3 py-1.5" style={{ color: 'var(--text-muted)' }} title={l.time}>
                       {timeAgo(l.time)}
                     </td>
                     <td className="px-3 py-1.5">{l.ip}</td>
                     <td className="px-3 py-1.5" style={{ color: 'var(--text-muted)' }}>
+                      {isIg && (
+                        <span
+                          style={{
+                            fontWeight: 700,
+                            marginRight: 6,
+                            background: 'linear-gradient(90deg, #833AB4, #dd2a7b, #F9A825)',
+                            WebkitBackgroundClip: 'text',
+                            backgroundClip: 'text',
+                            color: 'transparent',
+                          }}
+                        >
+                          IG
+                        </span>
+                      )}
                       {[l.country, safeDecode(l.city || '')].filter(Boolean).join('/')}
                     </td>
                     <td className="px-3 py-1.5" style={{ color: isProbe ? 'var(--error)' : cmd ? 'var(--prompt)' : 'var(--text)' }}>
